@@ -1,2 +1,3 @@
-version=0.1.0
-api_url=https://api.healthapp.local/v1
+app_name=HealthApp
+version=1.0.0-pacientes
+api_url=https://api.healthapp.local/v1/pacientes
